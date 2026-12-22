@@ -1,7 +1,7 @@
 ﻿<SAINT>
 
-<NAME Nominative="Σαββάτον πρὸ τῆς Ὑψώσεως" Short="Σαββάτον" Cmd="dow == 6"/>
+<NAME Nominative="Σάββατον πρὸ τῆς Ὑψώσεως" Short="Σάββατον" Cmd="dow == 6"/>
 
-<NAME Nominative="" Short="Σαββάτον" Cmd="dow != 6"/>
+<NAME Nominative="" Short="Σάββατον" Cmd="dow != 6"/>
 
 </SAINT>
