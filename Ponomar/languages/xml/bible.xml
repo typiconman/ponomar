@@ -64,7 +64,7 @@ GNU General Public License for details.
 	<BOOK Id="Jona" Name="Jonah" Chapters="4" Short="Jona" Intro="A reading from the Prophecy of Jonah"/>
 	<BOOK Id="Mica" Name="Micah" Chapters="7" Short="Mica" Intro="A reading from the Prophecy of Micah"/>
 	<BOOK Id="Nahum" Name="Nahum" Chapters="3" Short="Nahum" Intro="A reading from the Prophecy of Nahum"/>
-	<BOOK Id="Habak" Name="Habakuk" Chapters="3" Short="Habak" Intro="A reading from the Prophecy of Habakuk"/>
+	<BOOK Id="Habak" Name="Habakkuk" Chapters="3" Short="Habak" Intro="A reading from the Prophecy of Habakkuk"/>
 	<BOOK Id="Zeph" Name="Zephaniah" Chapters="3" Short="Zeph" Intro="A reading from the Prophecy of Zephaniah"/>
 	<BOOK Id="Hagg" Name="Haggai" Chapters="2" Short="Hagg" Intro="A reading from the Prophecy of Haggai"/>
 	<BOOK Id="Zech" Name="Zechariah" Chapters="14" Short="Zech" Intro="A reading from the Prophecy of Zechariah"/>
@@ -146,7 +146,7 @@ GNU General Public License for details.
 	<BOOK Id="Jona" Name="Jonah" Chapters="4" Short="Jona" Intro="A reading from the Prophecy of Jonah"/>
 	<BOOK Id="Mica" Name="Micah" Chapters="7" Short="Mica" Intro="A reading from the Prophecy of Micah"/>
 	<BOOK Id="Nahum" Name="Nahum" Chapters="3" Short="Nahum" Intro="A reading from the Prophecy of Nahum"/>
-	<BOOK Id="Habak" Name="Habakuk" Chapters="3" Short="Habak" Intro="A reading from the Prophecy of Habakuk"/>
+	<BOOK Id="Habak" Name="Habakkuk" Chapters="3" Short="Habak" Intro="A reading from the Prophecy of Habakkuk"/>
 	<BOOK Id="Zeph" Name="Zephaniah" Chapters="3" Short="Zeph" Intro="A reading from the Prophecy of Zephaniah"/>
 	<BOOK Id="Hagg" Name="Haggai" Chapters="2" Short="Hagg" Intro="A reading from the Prophecy of Haggai"/>
 	<BOOK Id="Zech" Name="Zechariah" Chapters="14" Short="Zech" Intro="A reading from the Prophecy of Zechariah"/>
@@ -285,7 +285,7 @@ GNU General Public License for details.
 	<BOOK Id="IV_Kings" Name="д҃ ца́рствъ" Chapters="25" Short="4 Цар." Intro="Ца́рствъ четве́ртыхъ чте́нїе"/>
 	<BOOK Id="I_Paral" Name="а҃ паралипоме́нѡнъ" Chapters="29" Short="1 Пар." Intro=""/>
 	<BOOK Id="II_Paral" Name="в҃ паралипоме́нѡнъ" Chapters="36" Short="2 Пар." Intro=""/>
-	<BOOK Id="I_Esdra" Name="а҃ є҆́здры " Chapters="10" Short="1 Езд." Intro=""/>
+	<BOOK Id="I_Esdra" Name="а҃ є҆́здры" Chapters="10" Short="1 Езд." Intro=""/>
 	<BOOK Id="Nehem" Name="Неемі́и" Chapters="13" Short="Неем" Intro=""/>
 	<BOOK Id="II_Esdra" Name="в҃ є҆́здры" Chapters="9" Short="2 Езд." Intro=""/>
 	<BOOK Id="Tobit" Name="Тѡві́т" Chapters="14" Short="Тов" Intro=""/>
@@ -308,7 +308,7 @@ GNU General Public License for details.
 	<BOOK Id="Hos" Name="Ѡ҆сі́а" Chapters="14" Short="Ос." Intro=""/>
 	<BOOK Id="Joel" Name="І҆ѡи́ль" Chapters="3" Short="Иоиль" Intro="Прⷪ҇ро́чества і҆ѡ́илева чте́нїе"/>
 	<BOOK Id="Amos" Name="А҆мѡ́съ" Chapters="9" Short="Ам." Intro=""/>
-	<BOOK Id="Obad" Name="А҆вді́й " Chapters="1" Short="Авд." Intro=""/>
+	<BOOK Id="Obad" Name="А҆вді́й" Chapters="1" Short="Авд." Intro=""/>
 	<BOOK Id="Jona" Name="І҆ѡ́ны" Chapters="4" Short="Ион." Intro="Прⷪ҇ро́чества і҆ѡ́нина чте́нїе"/>
 	<BOOK Id="Mica" Name="Мїхе́й" Chapters="7" Short="Мих." Intro="Прⷪ҇ро́чества мїхе́ина чте́нїе" Note="There may be some issue with Chapter 7 and the initial word of Verses 1 and 2. The .pdf and .hip files do not agree on what is to be displayed!"/>
 	<BOOK Id="Nahum" Name="Наꙋ́мъ" Chapters="3" Short="Наум" Intro=""/>
@@ -339,10 +339,10 @@ GNU General Public License for details.
 	<BOOK Id="Gal" Name="Къ гала́тѡмъ" Chapters="6" Short="Гал." Intro="Къ гала́тѡмъ посла́нїѧ ст҃гѡ а҆пⷭ҇ла па́ѵла чте́нїе"/>
 	<BOOK Id="Eph" Name="Ко є҆фесе́ємъ" Chapters="6" Short="Еф." Intro="Ко є҆фесе́ємъ посла́нїѧ ст҃гѡ а҆пⷭ҇ла па́ѵла чте́нїе"/>
 	<BOOK Id="Philip" Name="Къ фїлїпписі́ємъ" Chapters="4" Short="Флп." Intro="Къ фїлїпписі́ємъ посла́нїѧ ст҃гѡ а҆пⷭ҇ла па́ѵла чте́нїе"/>
-	<BOOK Id="Col" Name="Къ колосса́ємъ  " Chapters="4" Short="Кол." Intro="Къ колосса́ємъ посла́нїѧ ст҃гѡ а҆пⷭ҇ла па́ѵла чте́нїе"/>
+	<BOOK Id="Col" Name="Къ колосса́ємъ" Chapters="4" Short="Кол." Intro="Къ колосса́ємъ посла́нїѧ ст҃гѡ а҆пⷭ҇ла па́ѵла чте́нїе"/>
 	<BOOK Id="I_Thess" Name="Пе́рвое къ солꙋ́нѧнѡмъ" Chapters="5" Short="1 Сол." Intro=""/>
 	<BOOK Id="II_Thess" Name="Второ́е къ солꙋ́нѧнѡмъ" Chapters="3" Short="2 Сол." Intro=""/>
-	<BOOK Id="I_Tim" Name="Пе́рвое къ тїмоѳе́ю " Chapters="6" Short="1 Тим." Intro=""/>
+	<BOOK Id="I_Tim" Name="Пе́рвое къ тїмоѳе́ю" Chapters="6" Short="1 Тим." Intro=""/>
 	<BOOK Id="II_Tim" Name="Второ́е къ тїмоѳе́ю" Chapters="4" Short="2 Тим." Intro=""/>
 	<BOOK Id="Tit" Name="Къ ті́тꙋ" Chapters="3" Short="Тит." Intro="Къ ті́тꙋ посла́нїѧ ст҃гѡ а҆пⷭ҇ла па́ѵла чте́нїе"/>
 	<BOOK Id="Philemon" Name="Къ фїлимо́нꙋ" Chapters="1" Short="Флм." Intro="Къ фїлимо́нꙋ посла́нїѧ ст҃гѡ а҆пⷭ҇ла па́ѵла чте́нїе"/>
@@ -368,7 +368,7 @@ GNU General Public License for details.
 	<BOOK Id="IV_Kings" Name="4 царств" Chapters="25" Short="4 Цар." Intro="Царств четвертых чтение"/>
 	<BOOK Id="I_Paral" Name="1 паралипоменон" Chapters="29" Short="1 Пар." Intro=""/>
 	<BOOK Id="II_Paral" Name="2 паралипоменон" Chapters="36" Short="2 Пар." Intro=""/>
-	<BOOK Id="I_Esdra" Name="1 ездры " Chapters="10" Short="1 Езд." Intro=""/>
+	<BOOK Id="I_Esdra" Name="1 ездры" Chapters="10" Short="1 Езд." Intro=""/>
 	<BOOK Id="Nehem" Name="Неемии" Chapters="13" Short="Неем" Intro=""/>
 	<BOOK Id="II_Esdra" Name="2 ездры" Chapters="9" Short="2 Езд." Intro=""/>
 	<BOOK Id="Tobit" Name="Товит" Chapters="14" Short="Тов" Intro=""/>
@@ -586,8 +586,8 @@ GNU General Public License for details.
 	<BOOK Id="IV_Kings" Name="众王传四" Chapters="25" Short="列下" Intro="恭读众王传四"/>
 	<BOOK Id="I_Paral" Name="史书补遗一" Chapters="29" Short="历上／编上" Intro="恭读史书补遗一（纪年书一）"/>
 	<BOOK Id="II_Paral" Name="史书补遗二" Chapters="36" Short="历下／编下" Intro="恭读史书补遗二（纪年书二）"/>
-	<BOOK Id="II_Esdra" Name="艾斯德拉纪一" Chapters="9" Short="拉／厄上" Intro="恭读艾斯德拉纪一"/>
-	<BOOK Id="I_Esdra" Name="艾斯德拉纪二" Chapters="10" Short="艾斯德拉纪二" Intro="恭读艾斯德拉纪二"/>
+	<BOOK Id="II_Esdra" Name="艾斯德拉纪一" Chapters="9" Short="艾斯德拉纪一" Intro="恭读艾斯德拉纪一"/>
+	<BOOK Id="I_Esdra" Name="艾斯德拉纪二" Chapters="10" Short="拉／厄上" Intro="恭读艾斯德拉纪二"/>
 	<BOOK Id="Nehem" Name="奈俄弥亚纪" Chapters="13" Short="尼／厄下" Intro="恭读奈俄弥亚纪"/>
 	<BOOK Id="Tobit" Name="托维特传" Chapters="14" Short="多" Intro="恭读托维特传"/>
 	<BOOK Id="Judith" Name="虞狄特传" Chapters="16" Short="友" Intro="恭读虞狄特传"/>
@@ -773,13 +773,13 @@ GNU General Public License for details.
 	<BOOK Id="Ezek" Name="Ἰεζεκιὴλ" Chapters="48" Short="Ἰεζ" Intro="Προφητείας Ἰεζεκιὴλ τὸ Ἀνάγνωσμα"/>
 	<BOOK Id="Dan" Name="Δανιὴλ" Chapters="14" Short="Δαν" Intro="Προφητείας Δανιὴλ τὸ Ἀνάγνωσμα" Note="This is not strictly speaking the translation from the LXX, but done by Theodotion. The original version is found as an Appendix."/>
 	<BOOK Id="Hos" Name="Ὡσηέ" Chapters="14" Short="Ὡσηέ" Intro="A reading from the Prophecy of Hosea"/>
-	<BOOK Id="Joel" Name="Ἰωὴλ " Chapters="3" Short="Ἰωὴλ" Intro="Προφητείας Ἰωὴλ τὸ Ἀνάγνωσμα"/>
+	<BOOK Id="Joel" Name="Ἰωὴλ" Chapters="3" Short="Ἰωὴλ" Intro="Προφητείας Ἰωὴλ τὸ Ἀνάγνωσμα"/>
 	<BOOK Id="Amos" Name="Ἀμώς" Chapters="9" Short="Ἀμώς" Intro="A reading from the Prophecy of Amos"/>
 	<BOOK Id="Obad" Name="Ὀβδίας" Chapters="1" Short="Ὀβδ" Intro="A reading from the Prophecy of Obadiah"/>
 	<BOOK Id="Jona" Name="Ἰωνᾶς" Chapters="4" Short="Ἰωνᾶς" Intro="Προφητείας Ἰωνᾶ τὸ Ἀνάγνωσμα"/>
 	<BOOK Id="Mica" Name="Μιχαίας" Chapters="7" Short="Μιχ" Intro="Προφητείας Μιχαίου τὸ Ἀνάγνωσμα"/>
 	<BOOK Id="Nahum" Name="Ναούμ" Chapters="3" Short="Ναούμ" Intro="A reading from the Prophecy of Nahum"/>
-	<BOOK Id="Habak" Name="Ἀμβακούμ" Chapters="3" Short="Ἀμβ" Intro="A reading from the Prophecy of Habakuk"/>
+	<BOOK Id="Habak" Name="Ἀμβακούμ" Chapters="3" Short="Ἀμβ" Intro="A reading from the Prophecy of Habakkuk"/>
 	<BOOK Id="Zeph" Name="Σοφονίας" Chapters="3" Short="Σοφ" Intro="Προφητείας Σοφονίου τὸ Ἀνάγνωσμα"/>
 	<BOOK Id="Hagg" Name="Ἀγγαῖος" Chapters="2" Short="Ἀγγ" Intro="A reading from the Prophecy of Haggai"/>
 	<BOOK Id="Zech" Name="Ζαχαρίας" Chapters="14" Short="Ζαχ" Intro="Προφητείας Ζαχαρίου τὸ Ἀνάγνωσμα"/>
@@ -872,7 +872,7 @@ CVSep=":" Duration="-" SelectionSeparator=", " BCSep=" " FontSize="20" Orient="r
 	<BOOK Id="Jona" Name="يونان" Chapters="4" Short="Jona" Intro="A reading from the Prophecy of Jonah"/>
 	<BOOK Id="Mica" Name="ميخا" Chapters="7" Short="Mica" Intro="A reading from the Prophecy of Micah"/>
 	<BOOK Id="Nahum" Name="ناحوم" Chapters="3" Short="Nahum" Intro="A reading from the Prophecy of Nahum"/>
-	<BOOK Id="Habak" Name="حبقوق" Chapters="3" Short="Habak" Intro="A reading from the Prophecy of Habakuk"/>
+	<BOOK Id="Habak" Name="حبقوق" Chapters="3" Short="Habak" Intro="A reading from the Prophecy of Habakkuk"/>
 	<BOOK Id="Zeph" Name="صفنيا" Chapters="3" Short="Zeph" Intro="A reading from the Prophecy of Zephaniah"/>
 	<BOOK Id="Hagg" Name="حجى" Chapters="2" Short="Hagg" Intro="A reading from the Prophecy of Haggai"/>
 	<BOOK Id="Zech" Name="زكريا" Chapters="14" Short="Zech" Intro="A reading from the Prophecy of Zechariah"/>
