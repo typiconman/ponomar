@@ -2,7 +2,7 @@
 <SERVICE Type="0">
 <PRIMES Type="Normal"/>
 <MATINS>
-<SCRIPTURE Type="matins" Reading="Mk_16:1-8" Pericope="70"/>
+<SCRIPTURE Type="matins" Reading="Mk_16:1-8" Pericope="70" Cmd="dRank &lt; 7"/>
 </MATINS>
 <LITURGY>
 <SCRIPTURE Type="apostol" Reading="I Cor_16:13-24" Pericope="166" EffWeek="13" Cmd="ndayF == -217 &amp;&amp; ((doy &gt;= 231 &amp;&amp; doy &lt;= 252))"/>

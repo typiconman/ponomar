@@ -3,7 +3,7 @@
 <SERVICE Type="0">
 <PRIMES Type="Normal"/>
 <MATINS>
-<SCRIPTURE Type="matins" Reading="Jn_20:11-18" Pericope="64" Cmd="dRank &lt; 7"/>
+<SCRIPTURE Type="matins" Reading="Jn_20:11-18" Pericope="64" Cmd="dRank &lt; 7 || doy == 0"/>
 </MATINS>
 <LITURGY>
 <SCRIPTURE Type="apostol" Reading="Col_1:12-18" Pericope="250" EffWeek="28" Cmd="nday == -98 &amp;&amp; ((doy &gt;= 0 &amp;&amp; doy &lt;= 4) || doy == 6)"/>

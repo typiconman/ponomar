@@ -32,7 +32,7 @@
 	<!-- Wednesday of the Great Canon: p. 433: we allow oil and wine for the sake of the labor of vigil that is to come. But if annunciation falls on Thursday of the Canon, this privilege transfers to Monday. -->
 	<RULE Case="0000111" Cmd="nday == -18 || (nday == -20 &amp;&amp; doy == 80)"/>
 	<!-- Thursday of the Great Canon: p. 434: oil and wine -->
-	<RULE Case="0000111" Cmd="nday == -17 || (nday == -19 &amp;&amp; doy == -81)"/>
+	<RULE Case="0000111" Cmd="nday == -17 || (nday == -19 &amp;&amp; doy == 81)"/>
 	<!-- On the eve of the feast of Annunciation, if it falls before Lazarus Saturday, we allow oil and wine. -->
 	<RULE Case="0000111" Cmd="doy == 82"/>
 	<!-- On the Finding of the Head and the 40 Martyrs, we allow wine and oil, excpet it be clean week -->

@@ -2,7 +2,7 @@
 <SERVICE Type="0">
 <PRIMES Type="Normal"/>
 <MATINS>
-<SCRIPTURE Type="matins" Reading="Mk_16:1-8" Pericope="70"/>
+<SCRIPTURE Type="matins" Reading="Mk_16:1-8" Pericope="70" Cmd="dRank &lt; 7"/>
 </MATINS>
 <LITURGY>
 <SCRIPTURE Type="apostol" Reading="Rom_2:10-16" Pericope="81 (mid.)"/>
